@@ -1,0 +1,15 @@
+{
+  "name": "fhelottery",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install -w contracts && npm install -w frontend",
+    "build": "npm run build -w frontend",
+    "compile": "npm run compile -w contracts"
+  }
+}
+
